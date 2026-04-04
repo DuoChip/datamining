@@ -1,0 +1,2 @@
+model,threshold,accuracy,balanced_accuracy,precision,recall,f1,roc_auc,avg_precision,pred_positive_rate
+XGBoost,0.26,0.9238584969952296,0.49953101969717273,0.0,0.0,0.0,0.506674684272314,0.07658751518419607,0.0008673564215352209

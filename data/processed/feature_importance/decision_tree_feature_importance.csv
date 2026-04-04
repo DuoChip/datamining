@@ -1,0 +1,75 @@
+feature,importance,model
+num__UnitPrice,0.11135328969800741,DecisionTree
+num__GrossValue,0.1076141757156418,DecisionTree
+num__TotalAmount,0.10348209999209022,DecisionTree
+num__ShippingRatio,0.10316301252574492,DecisionTree
+num__ShippingCost,0.09419710019457762,DecisionTree
+num__Tax,0.07782426470267206,DecisionTree
+num__AvgAmountPerItem,0.07429705772282708,DecisionTree
+num__OrderMonth,0.04259109918761143,DecisionTree
+num__OrderDayOfWeek,0.03985655672450123,DecisionTree
+num__OrderYear,0.024556848410270265,DecisionTree
+num__Discount,0.02198722363590973,DecisionTree
+cat__Category_Home & Kitchen,0.015152308038464636,DecisionTree
+cat__Category_Books,0.010237732891270362,DecisionTree
+cat__State_CA,0.009242014336602714,DecisionTree
+cat__Brand_KiddoFun,0.009070245798591187,DecisionTree
+cat__Brand_NexPro,0.008510960730788608,DecisionTree
+cat__Brand_Zenith,0.008408008167562094,DecisionTree
+cat__Category_Electronics,0.008402453059259045,DecisionTree
+cat__Brand_Apex,0.008269145568416058,DecisionTree
+cat__Country_United Kingdom,0.007188309192787537,DecisionTree
+cat__City_San Diego,0.0069892469270857885,DecisionTree
+cat__Brand_UrbanStyle,0.006226676108040068,DecisionTree
+cat__State_TX,0.006215468473501904,DecisionTree
+cat__Country_United States,0.006177273584653277,DecisionTree
+cat__PaymentMethod_Credit Card,0.006168296330604262,DecisionTree
+cat__City_Fort Worth,0.006044883942065809,DecisionTree
+cat__PaymentMethod_Debit Card,0.005599314482124268,DecisionTree
+cat__City_Los Angeles,0.0050583817336369,DecisionTree
+cat__Country_India,0.005043563215250366,DecisionTree
+num__IsWeekend,0.004890759923267912,DecisionTree
+cat__City_Seattle,0.004270795450347395,DecisionTree
+cat__Brand_BrightLux,0.004161581790971932,DecisionTree
+cat__State_NC,0.0035261439359278762,DecisionTree
+cat__PaymentMethod_Amazon Pay,0.0034306113725239007,DecisionTree
+cat__City_San Jose,0.0033852768356317266,DecisionTree
+cat__Brand_HomeEase,0.003226684706197092,DecisionTree
+cat__City_Dallas,0.003127762882351853,DecisionTree
+cat__City_San Francisco,0.0029637188156053083,DecisionTree
+cat__City_Washington,0.002946758335439088,DecisionTree
+cat__Brand_ReadMore,0.0028101701214562126,DecisionTree
+cat__State_IN,0.0026244569195246078,DecisionTree
+cat__City_Indianapolis,0.0025916525252252087,DecisionTree
+cat__State_IL,0.0025058245589395746,DecisionTree
+cat__State_PA,0.0023590273550919377,DecisionTree
+cat__City_San Antonio,0.00189865203064621,DecisionTree
+cat__PaymentMethod_Cash on Delivery,0.0016549425552280258,DecisionTree
+cat__Country_Canada,0.0013572546950564905,DecisionTree
+cat__PaymentMethod_Net Banking,0.0012432169025190843,DecisionTree
+cat__State_WA,0.0011989065776028182,DecisionTree
+cat__Brand_CoreTech,0.001169110622354384,DecisionTree
+cat__State_FL,0.001071338717699916,DecisionTree
+cat__PaymentMethod_UPI,0.000885579617327827,DecisionTree
+cat__City_Austin,0.0008492764738194723,DecisionTree
+cat__Category_Sports & Outdoors,0.0004954678676624402,DecisionTree
+cat__Brand_FitLife,0.0004280173210230488,DecisionTree
+cat__Category_Toys & Games,0.0,DecisionTree
+num__Quantity,0.0,DecisionTree
+cat__Category_Clothing,0.0,DecisionTree
+cat__City_Jacksonville,0.0,DecisionTree
+num__OrderQuarter,0.0,DecisionTree
+cat__City_Charlotte,0.0,DecisionTree
+cat__City_Chicago,0.0,DecisionTree
+cat__City_Columbus,0.0,DecisionTree
+cat__City_Denver,0.0,DecisionTree
+cat__City_Houston,0.0,DecisionTree
+cat__City_New York,0.0,DecisionTree
+cat__Country_Australia,0.0,DecisionTree
+cat__City_Philadelphia,0.0,DecisionTree
+cat__City_Phoenix,0.0,DecisionTree
+cat__State_AZ,0.0,DecisionTree
+cat__State_CO,0.0,DecisionTree
+cat__State_NY,0.0,DecisionTree
+cat__State_OH,0.0,DecisionTree
+cat__State_DC,0.0,DecisionTree

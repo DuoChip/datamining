@@ -1,0 +1,2 @@
+model,threshold,accuracy,balanced_accuracy,precision,recall,f1,roc_auc,avg_precision,pred_positive_rate
+DummyPrior,0.5,0.9247258534167647,0.5,0.0,0.0,0.0,0.5,0.07527414658323524,0.0

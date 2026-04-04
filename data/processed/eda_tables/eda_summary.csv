@@ -1,0 +1,7 @@
+metric,value
+n_rows_raw,100000.0
+n_rows_final_orders,80705.0
+invalid_order_date,0.0
+duplicate_rows,0.0
+failed_ratio_final_orders,0.0753
+successful_ratio_final_orders,0.9247

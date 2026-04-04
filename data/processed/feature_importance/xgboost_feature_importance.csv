@@ -1,0 +1,75 @@
+feature,importance,model
+cat__State_AZ,0.019683836,XGBoost
+cat__State_IL,0.01762325,XGBoost
+cat__State_DC,0.017540397,XGBoost
+cat__Category_Home & Kitchen,0.017276483,XGBoost
+cat__City_Washington,0.017264878,XGBoost
+num__IsWeekend,0.017002579,XGBoost
+cat__City_Seattle,0.016935175,XGBoost
+cat__City_Philadelphia,0.016833844,XGBoost
+cat__State_OH,0.016264774,XGBoost
+cat__Brand_KiddoFun,0.016145058,XGBoost
+cat__State_PA,0.01593562,XGBoost
+cat__State_IN,0.015872328,XGBoost
+cat__Brand_HomeEase,0.015746966,XGBoost
+cat__Brand_ReadMore,0.015592856,XGBoost
+cat__City_Dallas,0.015501574,XGBoost
+cat__City_Chicago,0.015452558,XGBoost
+cat__Brand_Zenith,0.015378155,XGBoost
+cat__State_CO,0.015301811,XGBoost
+cat__City_Austin,0.015117342,XGBoost
+cat__City_Phoenix,0.015110103,XGBoost
+cat__City_Columbus,0.014975937,XGBoost
+cat__City_San Diego,0.014813917,XGBoost
+cat__City_San Jose,0.014545466,XGBoost
+num__ShippingRatio,0.014516593,XGBoost
+cat__Country_Canada,0.01448436,XGBoost
+cat__City_Charlotte,0.014215571,XGBoost
+cat__City_San Francisco,0.014191183,XGBoost
+cat__City_Indianapolis,0.014177428,XGBoost
+num__Tax,0.014042139,XGBoost
+cat__PaymentMethod_Net Banking,0.013984986,XGBoost
+cat__Category_Sports & Outdoors,0.013875977,XGBoost
+cat__Category_Electronics,0.013748368,XGBoost
+cat__Brand_CoreTech,0.013688523,XGBoost
+cat__State_CA,0.01360605,XGBoost
+num__TotalAmount,0.013411092,XGBoost
+cat__Brand_FitLife,0.013408525,XGBoost
+cat__Category_Books,0.0133886235,XGBoost
+cat__Country_United Kingdom,0.013324648,XGBoost
+cat__City_Fort Worth,0.0132760145,XGBoost
+cat__City_Los Angeles,0.013268977,XGBoost
+num__OrderYear,0.013223305,XGBoost
+num__UnitPrice,0.013214054,XGBoost
+cat__Brand_NexPro,0.013212747,XGBoost
+num__GrossValue,0.0131822545,XGBoost
+cat__City_San Antonio,0.013143473,XGBoost
+cat__Category_Toys & Games,0.013140733,XGBoost
+cat__City_Denver,0.013130926,XGBoost
+num__AvgAmountPerItem,0.013094657,XGBoost
+cat__PaymentMethod_Amazon Pay,0.013093965,XGBoost
+cat__PaymentMethod_UPI,0.0130826635,XGBoost
+num__Discount,0.012981689,XGBoost
+num__ShippingCost,0.01285767,XGBoost
+cat__Brand_BrightLux,0.012850762,XGBoost
+cat__PaymentMethod_Debit Card,0.012768043,XGBoost
+num__OrderMonth,0.012761414,XGBoost
+cat__Brand_UrbanStyle,0.012690089,XGBoost
+num__Quantity,0.012613775,XGBoost
+cat__City_Jacksonville,0.012612977,XGBoost
+cat__City_Houston,0.012546022,XGBoost
+cat__City_New York,0.012418174,XGBoost
+cat__State_NY,0.011908231,XGBoost
+cat__Brand_Apex,0.0118947,XGBoost
+cat__Country_Australia,0.011783379,XGBoost
+cat__PaymentMethod_Credit Card,0.011659825,XGBoost
+cat__Category_Clothing,0.011519564,XGBoost
+num__OrderDayOfWeek,0.0114955185,XGBoost
+cat__PaymentMethod_Cash on Delivery,0.011454642,XGBoost
+cat__Country_United States,0.0113258315,XGBoost
+num__OrderQuarter,0.011180576,XGBoost
+cat__State_TX,0.010977858,XGBoost
+cat__State_FL,0.010558792,XGBoost
+cat__Country_India,0.009097727,XGBoost
+cat__State_NC,0.0,XGBoost
+cat__State_WA,0.0,XGBoost
